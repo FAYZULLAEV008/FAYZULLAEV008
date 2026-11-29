@@ -79,10 +79,6 @@ const foziljon = {
   <img src="https://streak-stats.demolab.com?user=FAYZULLAEV008&theme=radical&hide_border=true&background=0D1117&ring=00F5A0&fire=7B2FF7&currStreakLabel=00F5A0&sideLabels=00D9F5&dates=8B949E" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=FAYZULLAEV008&bg_color=0D1117&color=00F5A0&line=7B2FF7&point=00D9F5&area=true&area_color=7B2FF7&hide_border=true&custom_title=Foziljon's%20Contribution%20Graph" width="100%" />
-</p>
-
 <!-- ================= SNAKE ================= -->
 <h2 align="center">🐍 Contribution Snake</h2>
 
