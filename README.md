@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/184678301?s=400&u=a55bea62dca6e5a3e8fdb55175ca761b76d85951&v=4" width="130" height="130" alt="Foziljon Fayzullayev" />
+<img src="./banner.svg" width="100%" alt="Foziljon Fayzullayev" />
 
 # Foziljon Fayzullayev
 
