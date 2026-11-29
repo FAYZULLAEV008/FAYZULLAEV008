@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 452 108" width="49%">
+  <defs>
+    <linearGradient id="bBg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05291f"/>
+      <stop offset="100%" stop-color="#031b14"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="450" height="106" rx="14" fill="url(#bBg2)" stroke="#10b981" stroke-opacity="0.38" stroke-width="1.3"/>
+  <rect x="20" y="20" width="134" height="22" rx="6" fill="#064e3b"/>
+  <text x="30" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="11" font-weight="700" fill="#6ee7b7">PYTHON · AIOGRAM</text>
+  <text x="430" y="36" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" font-weight="600" fill="#34d399">GitHub Repo ↗</text>
+  <text x="20" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="17" font-weight="700" fill="#ecfdf5">@slogam_bot — Slogam PPTX</text>
+  <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13" fill="#a7f3d0">Generates styled PowerPoint (.pptx) decks from any topic.</text>
+</svg>
